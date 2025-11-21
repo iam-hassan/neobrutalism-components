@@ -5,15 +5,20 @@
   "title": "Neobrutalism Blue",
   "cssVars": {
     "light": {
-      "background": "oklch(93.46% 0.0305 255.11)",
+      "background": "hsl(214, 95%, 93%)",
       "secondary-background": "oklch(23.93% 0 0)",
-      "main": "oklch(67.47% 0.1726 259.49)",
+      "main": "hsl(217, 100%, 66%)",
       "ring": "oklch(0% 0 0)",
       "foreground": "oklch(0% 0 0)",
       "main-foreground": "oklch(0% 0 0)",
       "border": "oklch(0% 0 0)",
       "overlay": "rgba(0, 0, 0, 0.8)",
-      "shadow": "4px 4px 0px 0px var(--border)"
+      "shadow": "4px 4px 0px 0px var(--border)",
+      "chart-1": "#5294FF",
+      "chart-2": "#FF4D50",
+      "chart-3": "#FACC00",
+      "chart-4": "#05E17A",
+      "chart-5": "#7A83FF"
     },
     "theme": {
       "color-main": "var(--main)",
