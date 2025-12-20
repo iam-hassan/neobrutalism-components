@@ -1,3 +1,8 @@
+<!-- imported-from-upstream -->
+**Originally created by [@ekmas](https://github.com/ekmas) in [ekmas/neobrutalism-components](https://github.com/ekmas/neobrutalism-components).** Imported under the **MIT** license with the original commit history, license, and credits preserved.
+
+---
+
 # Neobrutalism components
 
 <img src="public/preview.png" alt="preview">
